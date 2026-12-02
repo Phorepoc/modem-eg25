@@ -1,5 +1,5 @@
 /* Copyright The Phorepoc Authors
- * SPDX-License-Identifier: EPL-1.0 */
+ * SPDX-License-Identifier: Apache-2.0 */
 
 // atcore.cpp -- see atcore.h. Freestanding: no library calls.
 #include "atcore.h"

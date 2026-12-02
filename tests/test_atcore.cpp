@@ -1,5 +1,5 @@
 /* Copyright The Phorepoc Authors
- * SPDX-License-Identifier: EPL-1.0 */
+ * SPDX-License-Identifier: Apache-2.0 */
 
 // Host test for src/atcore: transcripts in EG25-G shape (3GPP 27.007 syntax). Build: tests/run.sh.
 #include "../src/atcore/atcore.h"

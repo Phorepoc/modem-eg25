@@ -2,7 +2,7 @@
 
 ```
  Phone / Messaging / connection manager            (platform, EPL, unchanged)
-   ETel -> CTSY (classic licensee interface) -> pheltsy (ours, EPL)
+   ETel -> CTSY (classic licensee interface) -> pheltsy (Phorepoc core)
         back-end interface (MPheModemBackend): power, SIM, registration, calls, SMS, packet contexts
           back end 1: AT + MBIM   -- AT over a USB serial port (u3g/umsm) or UART3 (fallback);
                                      MBIM control over the umb device for data sessions

@@ -1,5 +1,5 @@
 /* Copyright The Phorepoc Authors
- * SPDX-License-Identifier: EPL-1.0 */
+ * SPDX-License-Identifier: Apache-2.0 */
 /* The EG25-G power interface (phe_modem_power.c); callable from C++ kernel code. */
 #ifndef PHE_MODEM_POWER_H
 #define PHE_MODEM_POWER_H

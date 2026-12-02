@@ -1,5 +1,5 @@
 /* Copyright The Phorepoc Authors
- * SPDX-License-Identifier: EPL-1.0 */
+ * SPDX-License-Identifier: Apache-2.0 */
 
 // atcore.h -- the portable AT core of the EG25-G telephony adaptation.
 //

@@ -1,5 +1,5 @@
 /* Copyright The Phorepoc Authors
- * SPDX-License-Identifier: EPL-1.0 */
+ * SPDX-License-Identifier: Apache-2.0 */
 
 /* phe_modem_power.c -- the EG25-G power interface the Phorepoc kernel calls (a64uart.cpp, MODEM=1).
  * Built in the NuttX environment next to Apache NuttX's pinephone_modem.c (unmodified, third_party/nuttx):

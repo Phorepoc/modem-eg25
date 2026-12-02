@@ -4,7 +4,8 @@ Telephony and mobile data for discrete cellular modems, first the Quectel EG25-G
 x86 boards with a USB modem). Shipped inside the base image.
 
 ## Licences
-- Phorepoc's own code (`src/`, `port/`, `tests/`, `docs/`): EPL-1.0 (`LICENSE`).
+- Phorepoc's own code (`src/`, `port/`, `tests/`, `docs/`): Apache License 2.0 (`LICENSE`), the licence of the
+  NuttX and Zephyr code it ports.
 - `third_party/`: upstream files imported **unmodified** at pinned commits, each keeping its own licence
   header (ISC, BSD-2-Clause, BSD-4-Clause, Apache-2.0); see `NOTICE`, `third_party/SOURCES.lock` and
   `third_party/SHA256SUMS`; `sh third_party/check.sh` re-downloads and compares every file.

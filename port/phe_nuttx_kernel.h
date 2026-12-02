@@ -1,5 +1,5 @@
 /* Copyright The Phorepoc Authors
- * SPDX-License-Identifier: EPL-1.0 */
+ * SPDX-License-Identifier: Apache-2.0 */
 /* Forced include for NuttX's pinephone_modem.c inside the A64 kernel's NuttX environment
  * (adaptation-a64 display/nuttx/compat): its _err level goes to the kernel log. */
 #ifndef PHE_NUTTX_KERNEL_H
